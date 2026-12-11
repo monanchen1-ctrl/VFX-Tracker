@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wtm-video-workstation"
+version = "1.0.0"
+description = "wtm视频工作站v1 — AI 视频跟踪抠像与画中画透视合成工作台"
+requires-python = ">=3.11"
+dependencies = [
+    "av>=13", "numpy>=1.26", "opencv-contrib-python>=4.10", "scipy>=1.11",
+    "PySide6>=6.7,<7", "imageio-ffmpeg>=0.5", "Pillow>=10", "mediapipe>=0.10.21",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.gui-scripts]
+vfx-tracker = "vfx_tracker.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

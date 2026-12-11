@@ -1,0 +1,44 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Build & Packaging Artifacts
+build/
+dist/
+
+# Local Caches, Logs & Model Weights
+.cache/
+checkpoints/
+weights/
+*.log
+*.part
+*.pt
+*.pth
+*.safetensors
+*.task
+*.ckpt
+*.onnx
+
+# User Media, Samples & Project Files
+samples/
+outputs/
+results/
+*.vfxproj
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.zip
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
